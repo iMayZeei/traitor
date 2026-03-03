@@ -61,3 +61,7 @@ If the machine you're attempting privesc on cannot reach GitHub to download the 
 branch2 change 1 
 branch2 change 2 
 branch2 change 3 
+change from branch1
+branch1 change 1 
+branch1 change 2 
+branch1 change 3 
